@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "buzzer")(type "KiCad")(uri "${KIPRJMOD}/footprint/buzzer.pretty")(options "")(descr ""))
+  (lib (name "MP9486AGN-Z")(type "KiCad")(uri "${KIPRJMOD}/footprint/MP9486AGN-Z.pretty")(options "")(descr ""))
+)
